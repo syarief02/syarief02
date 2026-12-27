@@ -29,9 +29,6 @@
   <a href="https://komarev.com/ghpvc/?username=syarief02&label=PROFILE+VIEWS&color=00f0ff&style=for-the-badge">
     <img src="https://komarev.com/ghpvc/?username=syarief02&label=PROFILE+VIEWS&color=00f0ff&style=for-the-badge" alt="Profile Views" />
   </a>
-  <a href="https://user-badge.committers.top/malaysia/syarief02">
-    <img src="https://user-badge.committers.top/malaysia/syarief02.svg" alt="committers.top badge" />
-  </a>
 </p>
 
 <p align="center">
